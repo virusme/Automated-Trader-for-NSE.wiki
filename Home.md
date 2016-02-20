@@ -15,7 +15,7 @@ Requirements:
 * .NET Environment (usually Win7 onwards the operating systems comes pre-loaded with .NET environment)
 * stable Internet connection
 * Account with Interactive Brokers for trading
-* Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (*required only if you wish to activate **Auto Trade** feature*)
+* Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (_required only if you wish to activate **Auto Trade** feature_)
 
 ##Features
 ----------
