@@ -1,4 +1,3 @@
-
 Automated Trader for NSE
 =================================
 
@@ -89,9 +88,11 @@ Table of Contents
    
 * **The Portfolio Trader Login**
     * Your login details for **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/)
+    * Stored locally, in your computer, using strong encryption
     
 * **Report Settings**
     * Set your to and from email and its mail settings for report delivery
+    * Stored locally, in your computer, using strong encryption
     
 * **Process**
     * Click-once processing for downloading, order management, placing orders and report generation
@@ -104,6 +105,21 @@ Table of Contents
 ## How To
 
 ### Install
+* Well, there is nothing to install!
+* You will download a **.zip** from the [download area](#download)
+* Extract the **.zip** file to your chosen location, a new folder titled **TPT Automated Trader** will be created. For example, I have extracted the **.zip** to **D:\** drive
+![first_open](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/firstrun_open.png)
+
+### First Run
+* Double click on **TradingAutomation.exe**
+*  Enter license key when prompted
+
+![license_key](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/firstrun_key_2.png)
+
+>**Note**:
+> * License keys are emailed to your email address when you downloaded the software.
+> * It is not mandatory to input the license key. However, **Auto Trade** facility will be only be activated for valid licenses. In case of invalid license key, you will have access to all other facility i.e. Interactive Brokers Gateway interface, but not **Auto Trade**. You will have the option of activating **Auto Trade** using **Activate Auto Trade** button on the **Connection** tab.
+
 ### Connect to IB gateway
 >**Note**:
 > * IB Trader Workstation is a full-featured trading platform, it requires lots of memory and needs restart every 24 hours. Whereas IB Gateway is headless (no user-interface) connectivity to IB servers, it requires minimal memory and does not need restarts that often.
