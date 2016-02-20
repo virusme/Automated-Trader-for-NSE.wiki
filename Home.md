@@ -15,7 +15,8 @@ Automated Trader for NSE
 * Windows operating systems ( XP or higher)
 * .NET Environment (usually Win7 onwards the operating systems comes pre-loaded with .NET environment)
 * stable Internet connection (minimum speed 500kbps)
-* Account with Interactive Brokers for trading
+* Account with [Interactive Brokers](http://www.interactivebrokers.com) for trading
+* [Interactive Brokers Trader Workstation or Gateway](https://www.interactivebrokers.com/en/index.php?f=14099#tws-software)
 * Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (_required only if you wish to activate **Auto Trade** feature_)
 
 **Download**:
@@ -104,6 +105,10 @@ Table of Contents
 
 ### Install
 ### Connect to IB gateway
+>**Note**:
+> * IB Trader Workstation is a full-featured trading platform, it requires lots of memory and needs restart every 24 hours. Whereas IB Gateway is headless (no user-interface) connectivity to IB servers, it requires minimal memory and does not need restarts that often.
+> * To use with Automated Trader for NSE, I recommend IB Gateway because it is light-weight and does not need restarts
+ 
 ### Subscribe to account information
 ### Close open positions
 ### Place, modify or cancel orders
@@ -144,5 +149,4 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
-
 
