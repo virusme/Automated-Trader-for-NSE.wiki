@@ -1,3 +1,4 @@
+
 Automated Trader for NSE
 =================================
 
@@ -22,22 +23,22 @@ Requirements:
 
 
 ### Interactive Brokers (IB) connectivity
-* Connection
+* **Connection**
     * Connection status indicator
     * Connect to IB Gateway by setting IP address, log level, port number and client id including Connect and Disconnect buttons
     * Log: Server logs, Error logs, Clear error log button
  ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_connection.png)
 
     
-* Account 
+* **Account** 
     * Account number indicator
     * Last sync time indicator
-    * Subscribe and Unsubscribe buttons
+    * Subscribe, Unsubscribe and Clear Account Summary buttons
     * Summary and Portfolio tabs
     * Close Position by right-click on Portfolio
 ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_account.png)
 
-* Order
+* **Order**
     * Ticker description and Order description (including extra Ticker attributes and Order attributes)
     * What-If, Place Orders, GLOBAL CANCEL, Clear Orders buttons
     * Next Order-ID in-sync with IB Gateway
@@ -45,17 +46,17 @@ Requirements:
     * Cancel Order by right-click on Open Orders
  ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_orders.png)
 
-* Executions
+* **Executions**
     * Executions request settings
     * Request Executions and Clear Executions button
     * Reports tab
  ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_executions.png)
     
-* Settings
+* **Settings**
    * All settings i.e. connection, ticker and order settings saved in an XML file (ibSet.xml)
    * Every time the application loads, it will retrieve settings from the settings XML file
 
-* In-Sync
+* **In-Sync**
    *  Always in-sync with IB Gateway i.e. whenever IB Gateway delivers data, all logs, account summary, portfolio changes, order status changes are updated
 
 
