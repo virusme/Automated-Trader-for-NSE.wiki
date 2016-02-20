@@ -3,19 +3,33 @@ Automated Trader for NSE
 
 **Automated Trader for NSE** software is for trading the signals provided by **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/). The software is provided **FREE OF COST**.
 
-The software comes with:
+**The software comes with**:
 
-1. Host of simplified features for trading with [Interactive Brokers](http://www.interactiverbrokers.com) via IB Gateway api connectivity
-2. One click process for downloading, processing, placing and reporting of **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (activation license key required)
-3. Set and forget hands-free feature for performing the one-click process automatically everyday at a designated time [*disabled feature*]
+* Host of simplified features for trading with [Interactive Brokers](http://www.interactiverbrokers.com) via IB Gateway api connectivity
+* One click process for downloading, processing, placing and reporting of **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (activation license key required)
+* Set and forget hands-free feature for performing the one-click process automatically everyday at a designated time [*disabled feature*]
 
-Requirements:
+**Requirements**:
 
 * Windows operating systems ( XP or higher)
 * .NET Environment (usually Win7 onwards the operating systems comes pre-loaded with .NET environment)
-* stable Internet connection
+* stable Internet connection (minimum speed 500kbps)
 * Account with Interactive Brokers for trading
 * Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (_required only if you wish to activate **Auto Trade** feature_)
+
+**Download**:
+Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/automated-trader-for-nse/) to download this software.
+
+> **Note**:
+> * Please use a valid email address while registering to download the software.
+> * License key will be generated and emailed to your email address. You will have to input this license key when prompted during the first run.
+> * The software is made available with single-computer license i.e. locked to one computer.
+> * In case you want to run this software on multiple computers increase the number of license's required during the registration process or contact info@theportfoliotrader.com for assistance.
+
+
+Table of Contents
+---------------------
+[TOC]
 
 
 ##Features
@@ -79,6 +93,7 @@ Requirements:
 
 Support
 ---------
+Contact info@theportfoliotrader.com for assistance or if you have any queries
 
 License
 ----------
@@ -90,7 +105,7 @@ DISCLAIMER OF WARRANTY
 
 ALL THE COMPUTER PROGRAMS AND SOFTWARE ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. WE MAKE NO WARRANTIES, EXPRESS OR IMPLIED, THAT THEY ARE FREE OF ERROR, OR ARE CONSISTENT WITH ANY PARTICULAR STANDARD OF MERCHANTABILITY, OR THAT THEY WILL MEET YOUR REQUIREMENTS FOR ANY PARTICULAR APPLICATION. THEY SHOULD NOT BE RELIED ON FOR SOLVING A PROBLEM WHOSE INCORRECT SOLUTION COULD RESULT IN INJURY TO A PERSON OR LOSS OF PROPERTY. IF YOU DO USE THEM IN SUCH A MANNER, IT IS AT YOUR OWN RISK. THE AUTHOR AND PUBLISHER DISCLAIM ALL LIABILITY FOR DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES RESULTING FROM YOUR USE OF THE PROGRAMS.
 
-####Interactive Brokers API
+###Interactive Brokers API
 C# API is provided by [Interactive Brokers](http://www.interactivebrokers.com). Please refer to [Interactive Brokers](http://www.interactivebrokers.com) for any licensing terms and conditions of their API.
 
 **DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http:www.interactivebrokers.com) or any of its affiliates. 
@@ -103,3 +118,5 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
+
+
