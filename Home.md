@@ -43,7 +43,7 @@ Requirements:
     * Next Order-ID in-sync with IB Gateway
     * Open Orders and Order Status tab
     * Cancel Order by right-click on Open Orders
-![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_orders.png)
+ ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_orders.png)
 
 * Executions
     * Executions request settings
