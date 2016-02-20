@@ -95,10 +95,11 @@ Table of Contents
     * Stored locally, in your computer, using strong encryption
     
 * **Process**
-    * Click-once processing for downloading, order management, placing orders and report generation
+    * One-Click processing for downloading, order management, placing orders and report generation
 
-* **Order and Log Diary**
+* **Orders, Log Diary and Log**
 	* List of day's orders and log diary of orders
+	* Process log to keep you up-to-date on the current process
  
  ![Auto Trader](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_autotrade.png)
 
@@ -112,7 +113,7 @@ Table of Contents
 
 ### First Run
 * Double click on **TradingAutomation.exe**
-*  Enter license key when prompted
+* Enter license key when prompted
 
 ![license_key](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/firstrun_key_2.png)
 
@@ -121,9 +122,15 @@ Table of Contents
 > * It is not mandatory to input the license key. However, **Auto Trade** facility will be only be activated for valid licenses. In case of invalid license key, you will have access to all other facility i.e. Interactive Brokers Gateway interface, but not **Auto Trade**. You will have the option of activating **Auto Trade** using **Activate Auto Trade** button on the **Connection** tab.
 
 ### Connect to IB gateway
+* Go to **Connection** tab
+* Click **Connect** (usually the default setting provided will work, unless IB TWS/Gateway API settings are different to default setting
+
+![connect](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_connect.png)
+
 >**Note**:
 > * IB Trader Workstation is a full-featured trading platform, it requires lots of memory and needs restart every 24 hours. Whereas IB Gateway is headless (no user-interface) connectivity to IB servers, it requires minimal memory and does not need restarts that often.
 > * To use with Automated Trader for NSE, I recommend IB Gateway because it is light-weight and does not need restarts
+> * IB TWS/Gateway API settings??
  
 ### Subscribe to account information
 ### Close open positions
@@ -165,4 +172,5 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
+
 
