@@ -18,7 +18,7 @@ Requirements:
 * Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (_required only if you wish to activate **Auto Trade** feature_)
 
 
-[TOC]
+[[_TOC_]]
 
 ##Features
 ----------
