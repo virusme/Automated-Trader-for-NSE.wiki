@@ -123,7 +123,7 @@ Table of Contents
 
 ### Connect to IB gateway
 * Go to **Connection** tab
-* Click **Connect** (usually the default setting provided will work, unless IB TWS/Gateway API settings are different to default setting
+* Click **Connect** (usually the default setting provided will work, unless IB TWS/Gateway API settings are different to default setting)
 
 ![connect](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_connect.png)
 
