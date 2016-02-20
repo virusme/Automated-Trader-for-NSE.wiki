@@ -18,7 +18,8 @@ Requirements:
 * Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (_required only if you wish to activate **Auto Trade** feature_)
 
 
-[[_TOC_]]
+[### Interactive Brokers (IB) connectivity]
+[### Auto Trade]
 
 ##Features
 ----------
