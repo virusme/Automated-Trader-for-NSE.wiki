@@ -1,3 +1,4 @@
+
 Automated Trader for NSE
 =================================
 
@@ -18,7 +19,6 @@ Automated Trader for NSE
 * Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (_required only if you wish to activate **Auto Trade** feature_)
 
 **Download**:
-
 Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/automated-trader-for-nse/) to download this software.
 
 > **Note**:
@@ -31,6 +31,12 @@ Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/aut
 Table of Contents
 ---------------------
 [TOC]
+
+
+##Architecture
+-----------------
+
+![Automated Trader for NSE](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/AutomatedTrader_Diagram.png)
 
 
 ##Features
@@ -96,6 +102,9 @@ Support
 ---------
 Contact info@theportfoliotrader.com for assistance or if you have any queries
 
+How does it work
+--------------------
+
 License
 ----------
 All the computer programs and software are supplied with the explicit understanding that they are to be used for personal purposes only. It is expressly prohibited to use the software by any organisation, firm, Limited Liability Company or Private Limited company.
@@ -110,6 +119,7 @@ ALL THE COMPUTER PROGRAMS AND SOFTWARE ARE PROVIDED "AS IS" WITHOUT WARRANTY OF 
 C# API is provided by [Interactive Brokers](http://www.interactivebrokers.com). Please refer to [Interactive Brokers](http://www.interactivebrokers.com) for any licensing terms and conditions of their API.
 
 **DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http:www.interactivebrokers.com) or any of its affiliates. 
+
 
 
 Risk Disclosure Statement
