@@ -18,6 +18,7 @@ Automated Trader for NSE
 * Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/) (_required only if you wish to activate **Auto Trade** feature_)
 
 **Download**:
+
 Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/automated-trader-for-nse/) to download this software.
 
 > **Note**:
