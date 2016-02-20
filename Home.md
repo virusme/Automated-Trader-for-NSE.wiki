@@ -51,4 +51,12 @@ Requirements:
     * Reports tab
  ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_executions.png)
     
+* Settings
+   * All settings i.e. connection, ticker and order settings saved in an XML file (ibSet.xml)
+   * Every time the application loads, it will retrieve settings from the settings XML file
+
+* In-Sync
+   *  Always in-sync with IB Gateway i.e. whenever IB Gateway delivers data, all logs, account summary, portfolio changes, order status changes are updated
+
+
 ###Auto Trade
