@@ -48,7 +48,7 @@ Table of Contents
     * Connection status indicator
     * Connect to IB Gateway by setting IP address, log level, port number and client id including Connect and Disconnect buttons
     * Log: Server logs, Error logs, Clear error log button
- ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_connection.png)
+ ![Connection](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_connection.png)
 
     
 * **Account** 
@@ -57,7 +57,7 @@ Table of Contents
     * Subscribe, Unsubscribe and Clear Account Summary buttons
     * Summary and Portfolio tabs
     * Close Position by right-click on Portfolio
-![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_account.png)
+![Account](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_account.png)
 
 * **Order**
     * Ticker description and Order description (including extra Ticker attributes and Order attributes)
@@ -65,13 +65,13 @@ Table of Contents
     * Next Order-ID in-sync with IB Gateway
     * Open Orders and Order Status tab
     * Cancel Order by right-click on Open Orders
- ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_orders.png)
+ ![Orders](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_orders.png)
 
 * **Executions**
     * Executions request settings
     * Request Executions and Clear Executions button
     * Reports tab
- ![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_executions.png)
+ ![Executions](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_executions.png)
     
 * **Settings**
    * All settings i.e. connection, ticker and order settings saved in an XML file (ibSet.xml)
@@ -82,8 +82,23 @@ Table of Contents
 
 
 ###Auto Trade
+* **Trade Settings**
+   * Set paths for downloaded files
+   * Manage your trade details such as exchange, position size, margin, etc.
+   
+* **The Portfolio Trader Login**
+    * Your login details for **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/)
+    
+* **Report Settings**
+    * Set your to and from email and its mail settings for report delivery
+    
+* **Process**
+    * Click-once processing for downloading, order management, placing orders and report generation
 
-
+* **Order and Log Diary**
+	* List of day's orders and log diary of orders
+ 
+ ![Auto Trader](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_autotrade.png)
 
 ## How To
 
