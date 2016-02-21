@@ -1,4 +1,5 @@
 
+
 Automated Trader for NSE
 =================================
 
@@ -36,7 +37,7 @@ Table of Contents
 
 ##Architecture
 -----------------
-
+The architecture of this software is presented in the figure below:
 ![Automated Trader for NSE](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/AutomatedTrader_Diagram.png)
 
 
@@ -51,6 +52,9 @@ Table of Contents
     * Log: Server logs, Error logs, Clear error log button
  ![Connection](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_connection.png)
 
+>**Note**:
+>* Server and error logs provide a log of IB server requests and any error reports that IB Server reports or that arise due to connection with IB Server
+> ![servererr](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_servererrlogs.png)
     
 * **Account** 
     * Account number indicator
@@ -159,7 +163,7 @@ Table of Contents
 * Click **Ext. Ticker Attr.**
 * Make changes and click **Apply**
 
-![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_extticker.png)
+![placeorder_extticker](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_extticker.png)
 
 
 #### Changing extended order attributes
@@ -167,7 +171,7 @@ Table of Contents
 * Click **Ext. Order Attr.**
 * Make changes and click **Apply**
 
-![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_extorder.png)
+![placeorder_extorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_extorder.png)
 
 
 >**Note**:
@@ -180,20 +184,35 @@ Table of Contents
 * Go to **Orders** --> **Open Orders** tab
 * Right click on the order that you wish to cancel and select **Cancel Order**
 
-![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_cancel.png)
+![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_cancel.png)
 
 ### Check executions
+* Go to **Executions** tab
+* Click **Request Executions**
+* In case, you want to retreive the execution report of a particular order, use the form provided to fill in the details before clicking **Request Executions**
+
+![reqexe](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_reqexecutions.png)
+
+>**Note**:
+>* Interactive Brokers provide execution report for the day (24 hours) and the **Report** table is always in-sync with IB data. Therefore, in most cases you will rarely have to **Request Executions** as they are delivered to this software as and when IB reports it.
+
 ### Auto Trade: Set Trade Settings
+
+
 ### Auto Trade: Set TPT Settings
+
+
 ### Auto Trade: Set Report Settings
+
+
 ### Auto Trade:  One-Click Process
+
+
 
 Support
 ---------
 Contact info@theportfoliotrader.com for assistance or if you have any queries
 
-How does it work
---------------------
 
 License
 ----------
@@ -219,3 +238,4 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
+
