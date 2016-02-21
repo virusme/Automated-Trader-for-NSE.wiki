@@ -1,3 +1,4 @@
+
 Automated Trader for NSE
 =================================
 
@@ -133,8 +134,54 @@ Table of Contents
 > * IB TWS/Gateway API settings??
  
 ### Subscribe to account information
+* Go to **Account** tab
+* Click **Subscribe**
+
+![account](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_acct_subscribe.png)
+
 ### Close open positions
-### Place, modify or cancel orders
+* Go to **Account** --> **Portfolio** tab
+* Right-click on the open position that you intend to close
+* Click **Close Position**
+
+![closepos](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_portfolio_closepos.png)
+
+
+### Place or modify orders
+* Go to **Orders** tab
+* Click **Place/Modify Order**
+* A pop dialog opens up where you can enter your order details and click **Place/Modify Order**
+
+![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders.png)
+
+#### Changing extended ticker attributes
+* Go to **Orders** --> **Place/Modify Order**
+* Click **Ext. Ticker Attr.**
+* Make changes and click **Apply**
+
+![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_extticker.png)
+
+
+#### Changing extended order attributes
+* Go to **Orders** --> **Place/Modify Order**
+* Click **Ext. Order Attr.**
+* Make changes and click **Apply**
+
+![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_extorder.png)
+
+
+>**Note**:
+>* Default settings work fine for day orders
+>* Everytime **Apply** is clicked, the settings are saved automatically for future use
+>* **GLOBAL CANCEL** cancels all open orders in one go.
+
+
+### Cancel orders
+* Go to **Orders** --> **Open Orders** tab
+* Right click on the order that you wish to cancel and select **Cancel Order**
+
+![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_cancel.png)
+
 ### Check executions
 ### Auto Trade: Set Trade Settings
 ### Auto Trade: Set TPT Settings
@@ -172,5 +219,3 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
-
-
