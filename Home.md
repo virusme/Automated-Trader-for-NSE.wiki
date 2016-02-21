@@ -1,5 +1,4 @@
 
-
 Automated Trader for NSE
 =================================
 
@@ -52,9 +51,6 @@ The architecture of this software is presented in the figure below:
     * Log: Server logs, Error logs, Clear error log button
  ![Connection](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_connection.png)
 
->**Note**:
->* Server and error logs provide a log of IB server requests and any error reports that IB Server reports or that arise due to connection with IB Server
-> ![servererr](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_servererrlogs.png)
     
 * **Account** 
     * Account number indicator
@@ -136,6 +132,9 @@ The architecture of this software is presented in the figure below:
 > * IB Trader Workstation is a full-featured trading platform, it requires lots of memory and needs restart every 24 hours. Whereas IB Gateway is headless (no user-interface) connectivity to IB servers, it requires minimal memory and does not need restarts that often.
 > * To use with Automated Trader for NSE, I recommend IB Gateway because it is light-weight and does not need restarts
 > * IB TWS/Gateway API settings??
+>* Server and error logs provide a log of IB server requests and any error reports that IB Server reports or that arise due to connection with IB Server
+> ![servererr](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_servererrlogs.png)
+
  
 ### Subscribe to account information
 * Go to **Account** tab
@@ -175,8 +174,9 @@ The architecture of this software is presented in the figure below:
 
 
 >**Note**:
+>* For definition and description of each of the parameters in ticker attributes or order attributes please visit [Interactive Brokers knowledge base](https://ibkb.interactivebrokers.com/)
 >* Default settings work fine for day orders
->* Everytime **Apply** is clicked, the settings are saved automatically for future use
+>* Every time **Apply** is clicked, the settings are saved automatically for future use
 >* **GLOBAL CANCEL** cancels all open orders in one go.
 
 
@@ -197,16 +197,77 @@ The architecture of this software is presented in the figure below:
 >* Interactive Brokers provide execution report for the day (24 hours) and the **Report** table is always in-sync with IB data. Therefore, in most cases you will rarely have to **Request Executions** as they are delivered to this software as and when IB reports it.
 
 ### Auto Trade: Set Trade Settings
+The data provided in this setting will be used by auto-trade for determining your security type, exchange, position size, etc.
+
+* Go to **Auto Trade** tab
+* Click **Trade Settings**
+* Make changes as required and click **Apply**
+*  Default settings work well
+*  Definition of terms:
+  * **File Path**: Location or a directory where you want the downloaded files to be saved. If left empty, the default is the folder the application is running in.
+  * **Exchange**:  NSE( default). The exchange this auto-trade will be working on
+  * **Market Prefix**: NSE_ (default)
+  * **Currency**: INR (default). The currency this auto-trade will be utilising
+  * **Sec. Type**: STK (default). The security type this auto-trade will be trading
+  * **Leverage**: 1.0 (default). The leverage/margin you wish to use.
+  * **Allocation**: 100% (default). The percentage of capital you wish to auto-trade with. For example, if you have INR 100K, and set **Allocation** as 60%, then only INR 60K will be used for auto-trade
+  * **Position Size**: 10% (default). The percentage of allocated capital per position
+  * **Max. Amount**: 2000000 (default). Any high number you wish, this is used to make sure no *crazy* orders are placed on the market
+
+![tpt_trade](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_at_tradeset.png)
+
+>**Note**:
+>* Do not change settings under **Trades Sheet Settings**, **Auto Trade** will not work if you change this setting
+>* Every time **Apply** is clicked, the settings are saved for future use
 
 
-### Auto Trade: Set TPT Settings
+### Auto Trade: Set TPT Web Settings
+The login and password provided here will be used to login to **The Portfolio Trader**'s website.
 
+* Go to **Auto Trade** tab
+* Click **tPT Web Settings**
+* You should enter your login and password that you use to access **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/)
+* This data is stored locally on your computer using strong encryption for future use
+
+![tpt_web](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_tptset.png)
 
 ### Auto Trade: Set Report Settings
+The data provided here will be used for generating and saving reports, as well as emailing the report to your chosen email address
+
+* Go to **Auto Trade** tab
+* Click **Report Settings**
+* Make changes as required and click **Apply**
+* Definition of terms:
+  * **From-Email Settings**
+     * **Email Address**:  An email address that you own from which you want to send email from
+     * **Password**: Password to the above email-address
+     * **Custom Email Subject**: A tag or an identifier that will be prefixed to the subject of the email for your identification at the other end. You can chose to leave this empty.
+  * **Mail Settings**: This setting will let your computer know how to send the email
+     * **SMTP**: SMTP address of your from-email address provider. The one shown in the figure below is from **GMAIL**
+     * **Port**: Port number settings for your from-email address provider. The one shown in the figure below is from **GMAIL**
+   * **To-Email Settings**
+      * **To Email Address**: An email address that you may/may not own to which you want the email with report attached to be sent to
+
+![tpt_report](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_reportset.png)
+
+>**Note**:
+>* To send an email, one needs an email address where the email originates (from-email) and a destination email (to-email)
+>* **From-Email** and **To-Email** could be the same email address
 
 
 ### Auto Trade:  One-Click Process
+This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-trading/nse-trading-trades/), check account information, process orders, manage orders, generate new orders to be placed, place orders to IB server, prepare a detailed report of this processing and email the report.
 
+* Go to**Auto Trade** tab
+* Click **Process**
+* And that's it!
+
+![tpt_process](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_process.png)
+
+>**note**:
+>* The figure above shows the detailed process log
+>* The reports are saved in the directory where this application resides under **reports** directory
+>* Reports are organised in **MMYYYY** folder with **ddMMYYY.xlsx** format, for example report for **19th February 2016** will be under **reports/022016/** and the file name would be **19022016.xlsx**
 
 
 Support
@@ -227,7 +288,7 @@ ALL THE COMPUTER PROGRAMS AND SOFTWARE ARE PROVIDED "AS IS" WITHOUT WARRANTY OF 
 ###Interactive Brokers API
 C# API is provided by [Interactive Brokers](http://www.interactivebrokers.com). Please refer to [Interactive Brokers](http://www.interactivebrokers.com) for any licensing terms and conditions of their API.
 
-**DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http:www.interactivebrokers.com) or any of its affiliates. 
+**DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http://www.interactivebrokers.com) or any of its affiliates. 
 
 
 
@@ -238,4 +299,3 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
-
