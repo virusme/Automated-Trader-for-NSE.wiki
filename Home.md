@@ -184,7 +184,7 @@ The architecture of this software is presented in the figure below:
 * Go to **Orders** --> **Open Orders** tab
 * Right click on the order that you wish to cancel and select **Cancel Order**
 
-![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_placed_orders_cancel.png)
+![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_cancel.png)
 
 ### Check executions
 * Go to **Executions** tab
@@ -264,10 +264,24 @@ This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-tradin
 
 ![tpt_process](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_process.png)
 
->**note**:
+>**Note**:
 >* The figure above shows the detailed process log
 >* The reports are saved in the directory where this application resides under **reports** directory
 >* Reports are organised in **MMYYYY** folder with **ddMMYYY.xlsx** format, for example report for **19th February 2016** will be under **reports/022016/** and the file name would be **19022016.xlsx**
+
+###Auto Trader: Report Format
+
+![tpt_report](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_report.png)
+
+The report that will generated and emailed would consist of:
+
+*  *Summary*: Summary of your account and placed orders
+* *Process Log*: Process log of auto-trade
+* *Log Diary*: Daily log of number of buy, sell, open positions and comments
+* *Orders*:  Buy, sell that have been placed via auto-trade and open orders 
+* *The Portfolio Trader*: The Portfolio Trader's orders for the day
+* *Portfolio*: A snapshot of your portfolio at the time of processing
+* *API Error Logs*: Error log from the IB server
 
 
 Support
@@ -288,7 +302,7 @@ ALL THE COMPUTER PROGRAMS AND SOFTWARE ARE PROVIDED "AS IS" WITHOUT WARRANTY OF 
 ###Interactive Brokers API
 C# API is provided by [Interactive Brokers](http://www.interactivebrokers.com). Please refer to [Interactive Brokers](http://www.interactivebrokers.com) for any licensing terms and conditions of their API.
 
-**DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http://www.interactivebrokers.com) or any of its affiliates. 
+**DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http:www.interactivebrokers.com) or any of its affiliates. 
 
 
 
@@ -299,3 +313,4 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
+
