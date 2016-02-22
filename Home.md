@@ -184,7 +184,7 @@ The architecture of this software is presented in the figure below:
 * Go to **Orders** --> **Open Orders** tab
 * Right click on the order that you wish to cancel and select **Cancel Order**
 
-![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_cancel.png)
+![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_placed_orders_cancel.png)
 
 ### Check executions
 * Go to **Executions** tab
