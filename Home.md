@@ -1,4 +1,3 @@
-
 Automated Trader for NSE
 =================================
 
@@ -184,7 +183,7 @@ The architecture of this software is presented in the figure below:
 * Go to **Orders** --> **Open Orders** tab
 * Right click on the order that you wish to cancel and select **Cancel Order**
 
-![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_cancel.png)
+![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_placed_orders_cancel.png)
 
 ### Check executions
 * Go to **Executions** tab
@@ -313,4 +312,6 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
+
+
 
