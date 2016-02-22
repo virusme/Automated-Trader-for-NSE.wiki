@@ -1,3 +1,4 @@
+
 Automated Trader for NSE
 =================================
 
@@ -265,8 +266,6 @@ This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-tradin
 
 >**Note**:
 >* The figure above shows the detailed process log
->* The reports are saved in the directory where this application resides under **reports** directory
->* Reports are organised in **MMYYYY** folder with **ddMMYYY.xlsx** format, for example report for **19th February 2016** will be under **reports/022016/** and the file name would be **19022016.xlsx**
 
 ###Auto Trader: Report Format
 
@@ -282,6 +281,9 @@ The report that will generated and emailed would consist of:
 * *Portfolio*: A snapshot of your portfolio at the time of processing
 * *API Error Logs*: Error log from the IB server
 
+>**Note**:
+>* The reports are saved in the directory where this application resides under **reports** directory
+>* Reports are organised in **MMYYYY** folder with **ddMMYYY.xlsx** format, for example report for **19th February 2016** will be under **reports/022016/** and the file name would be **19022016.xlsx**
 
 Support
 ---------
@@ -312,6 +314,3 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
-
-
-
