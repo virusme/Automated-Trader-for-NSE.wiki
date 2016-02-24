@@ -31,7 +31,7 @@ Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/aut
 
 Table of Contents
 ---------------------
-[TOC]
+__TOC__
 
 
 ##Architecture
