@@ -131,7 +131,7 @@ The architecture of this software is presented in the figure below:
 >**Note**:
 > * IB Trader Workstation is a full-featured trading platform, it requires lots of memory and needs restart every 24 hours. Whereas IB Gateway is headless (no user-interface) connectivity to IB servers, it requires minimal memory and does not need restarts that often.
 > * To use with Automated Trader for NSE, I recommend IB Gateway because it is light-weight and does not need restarts
-> * IB TWS/Gateway API settings??
+> * [Instructions on to how to enable connectivity to IB Gateway or Trader Workstation](https://github.com/virusme/Automated-Trader-for-NSE/wiki/IB-API-Settings) 
 >* Server and error logs provide a log of IB server requests and any error reports that IB Server reports or that arise due to connection with IB Server
 > ![servererr](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_servererrlogs.png)
 
