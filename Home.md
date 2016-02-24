@@ -123,15 +123,16 @@ The architecture of this software is presented in the figure below:
 > * It is not mandatory to input the license key. However, **Auto Trade** facility will be only be activated for valid licenses. In case of invalid license key, you will have access to all other facility i.e. Interactive Brokers Gateway interface, but not **Auto Trade**. You will have the option of activating **Auto Trade** using **Activate Auto Trade** button on the **Connection** tab.
 
 ### Connect to IB gateway
+* Log in to your IB account via IB Gateway or Trader Workstation
 * Go to **Connection** tab
 * Click **Connect** (usually the default setting provided will work, unless IB TWS/Gateway API settings are different to default setting)
 
 ![connect](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_connect.png)
 
 >**Note**:
+> * [Instructions on to how to enable connectivity to IB Gateway or Trader Workstation](https://github.com/virusme/Automated-Trader-for-NSE/wiki/IB-API-Settings) 
 > * IB Trader Workstation is a full-featured trading platform, it requires lots of memory and needs restart every 24 hours. Whereas IB Gateway is headless (no user-interface) connectivity to IB servers, it requires minimal memory and does not need restarts that often.
 > * To use with Automated Trader for NSE, I recommend IB Gateway because it is light-weight and does not need restarts
-> * [Instructions on to how to enable connectivity to IB Gateway or Trader Workstation](https://github.com/virusme/Automated-Trader-for-NSE/wiki/IB-API-Settings) 
 >* Server and error logs provide a log of IB server requests and any error reports that IB Server reports or that arise due to connection with IB Server
 > ![servererr](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_servererrlogs.png)
 
