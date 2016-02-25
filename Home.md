@@ -130,6 +130,7 @@ The architecture of this software is presented in the figure below:
 > * License keys are emailed to your email address when you downloaded the software.
 > * It is not mandatory to input the license key. However, **Auto Trade** facility will be only be activated for valid licenses. In case of invalid license key, you will have access to all other facility i.e. Interactive Brokers Gateway interface, but not **Auto Trade**. You will have the option of activating **Auto Trade** using **Activate Auto Trade** button on the **Connection** tab.
 
+
 ### Connect to IB gateway
 * Log in to your IB account via IB Gateway or Trader Workstation
 * Go to **Connection** tab
@@ -145,11 +146,14 @@ The architecture of this software is presented in the figure below:
 > ![servererr](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_servererrlogs.png)
 
  
+
 ### Subscribe to account information
 * Go to **Account** tab
 * Click **Subscribe**
 
 ![account](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_acct_subscribe.png)
+
+
 
 ### Close open positions
 * Go to **Account** --> **Portfolio** tab
@@ -159,6 +163,7 @@ The architecture of this software is presented in the figure below:
 ![closepos](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_portfolio_closepos.png)
 
 
+
 ### Place or modify orders
 * Go to **Orders** tab
 * Click **Place/Modify Order**
@@ -166,12 +171,15 @@ The architecture of this software is presented in the figure below:
 
 ![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders.png)
 
+
+
 #### Changing extended ticker attributes
 * Go to **Orders** --> **Place/Modify Order**
 * Click **Ext. Ticker Attr.**
 * Make changes and click **Apply**
 
 ![placeorder_extticker](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_extticker.png)
+
 
 
 #### Changing extended order attributes
@@ -189,11 +197,14 @@ The architecture of this software is presented in the figure below:
 >* **GLOBAL CANCEL** cancels all open orders in one go.
 
 
+
 ### Cancel orders
 * Go to **Orders** --> **Open Orders** tab
 * Right click on the order that you wish to cancel and select **Cancel Order**
 
 ![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_placed_orders_cancel.png)
+
+
 
 ### Check executions
 * Go to **Executions** tab
@@ -204,6 +215,8 @@ The architecture of this software is presented in the figure below:
 
 >**Note**:
 >* Interactive Brokers provide execution report for the day (24 hours) and the **Report** table is always in-sync with IB data. Therefore, in most cases you will rarely have to **Request Executions** as they are delivered to this software as and when IB reports it.
+
+
 
 ### Auto Trade: Set Trade Settings
 The data provided in this setting will be used by auto-trade for determining your security type, exchange, position size, etc.
@@ -230,6 +243,8 @@ The data provided in this setting will be used by auto-trade for determining you
 >* Every time **Apply** is clicked, the settings are saved for future use
 
 
+
+
 ### Auto Trade: Set TPT Web Settings
 The login and password provided here will be used to login to **The Portfolio Trader**'s website.
 
@@ -239,6 +254,8 @@ The login and password provided here will be used to login to **The Portfolio Tr
 * This data is stored locally on your computer using strong encryption for future use
 
 ![tpt_web](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_tptset.png)
+
+
 
 ### Auto Trade: Set Report Settings
 The data provided here will be used for generating and saving reports, as well as emailing the report to your chosen email address
@@ -264,6 +281,8 @@ The data provided here will be used for generating and saving reports, as well a
 >* **From-Email** and **To-Email** could be the same email address
 
 
+
+
 ### Auto Trade:  One-Click Process
 This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-trading/nse-trading-trades/), check account information, process orders, manage orders, generate new orders to be placed, place orders to IB server, prepare a detailed report of this processing and email the report.
 
@@ -275,6 +294,8 @@ This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-tradin
 
 >**Note**:
 >* The figure above shows the detailed process log
+
+
 
 ###Auto Trader: Report Format
 
@@ -294,9 +315,12 @@ The report that will generated and emailed would consist of:
 >* The reports are saved in the directory where this application resides under **reports** directory
 >* Reports are organised in **MMYYYY** folder with **ddMMYYY.xlsx** format, for example report for **19th February 2016** will be under **reports/022016/** and the file name would be **19022016.xlsx**
 
+
+
 Support
 ---------
 Contact info@theportfoliotrader.com for assistance or if you have any queries
+
 
 
 License
