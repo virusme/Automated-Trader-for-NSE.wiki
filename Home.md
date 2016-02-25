@@ -49,6 +49,7 @@ The architecture of this software is presented in the figure below:
     * Connection status indicator
     * Connect to IB Gateway by setting IP address, log level, port number and client id including Connect and Disconnect buttons
     * Log: Server logs, Error logs, Clear error log button
+
  ![Connection](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_connection.png)
 
     
@@ -58,7 +59,8 @@ The architecture of this software is presented in the figure below:
     * Subscribe, Unsubscribe and Clear Account Summary buttons
     * Summary and Portfolio tabs
     * Close Position by right-click on Portfolio
-![Account](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_account.png)
+
+    ![Account](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_account.png)
 
 * **Order**
     * Ticker description and Order description (including extra Ticker attributes and Order attributes)
@@ -66,13 +68,15 @@ The architecture of this software is presented in the figure below:
     * Next Order-ID in-sync with IB Gateway
     * Open Orders and Order Status tab
     * Cancel Order by right-click on Open Orders
- ![Orders](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_orders.png)
+
+    ![Orders](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_orders.png)
 
 * **Executions**
     * Executions request settings
     * Request Executions and Clear Executions button
     * Reports tab
- ![Executions](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_executions.png)
+
+    ![Executions](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_executions.png)
     
 * **Settings**
    * All settings i.e. connection, ticker and order settings saved in an XML file (ibSet.xml)
@@ -102,15 +106,19 @@ The architecture of this software is presented in the figure below:
 	* List of day's orders and log diary of orders
 	* Process log to keep you up-to-date on the current process
  
- ![Auto Trader](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_autotrade.png)
+  ![Auto Trader](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_autotrade.png)
+
 
 ## How To
+
 
 ### Install
 * Well, there is nothing to install!
 * You will download a **.zip** from the [download area](#download)
 * Extract the **.zip** file to your chosen location, a new folder titled **TPT Automated Trader** will be created. For example, I have extracted the **.zip** to **D:\** drive
+
 ![first_open](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/firstrun_open.png)
+
 
 ### First Run
 * Double click on **TradingAutomation.exe**
