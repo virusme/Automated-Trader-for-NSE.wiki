@@ -1,6 +1,6 @@
-
 Automated Trader for NSE
 =================================
+
 
 **Automated Trader for NSE** software is for trading the signals provided by **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/). The software is provided **FREE OF COST**.
 
@@ -28,10 +28,41 @@ Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/aut
 > * The software is made available with single-computer license i.e. locked to one computer.
 > * In case you want to run this software on multiple computers increase the number of license's required during the registration process or contact info@theportfoliotrader.com for assistance.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 Table of Contents
----------------------
-__TOC__
+-----------------
+[Automated Trader for NSE](#automated-trader-for-nse)
+  - [Architecture](#architecture)
+  - [Features](#features)
+    - [Interactive Brokers (IB) connectivity](#interactive-brokers-ib-connectivity)
+    - [Auto Trade](#auto-trade)
+  - [How To](#how-to)
+    - [Set Up](#set-up)
+      - [Install](#install)
+      - [First Run](#first-run)
+    - [Connect to IB gateway](#connect-to-ib-gateway)
+    - [Subscribe to account information](#subscribe-to-account-information)
+    - [Close open positions](#close-open-positions)
+    - [Place or modify orders](#place-or-modify-orders)
+      - [Changing extended ticker attributes](#changing-extended-ticker-attributes)
+      - [Changing extended order attributes](#changing-extended-order-attributes)
+    - [Cancel orders](#cancel-orders)
+    - [Check executions](#check-executions)
+    - [Auto Trade: Set Trade Settings](#auto-trade-set-trade-settings)
+    - [Auto Trade: Set TPT Web Settings](#auto-trade-set-tpt-web-settings)
+    - [Auto Trade: Set Report Settings](#auto-trade-set-report-settings)
+    - [Auto Trade:  One-Click Process](#auto-trade--one-click-process)
+  - [Support](#support)
+  - [License](#license)
+  - [Risk Disclosure Statement](#risk-disclosure-statement)
+
+> _Note_: _Table of Contents_  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
 
 
 ##Architecture
