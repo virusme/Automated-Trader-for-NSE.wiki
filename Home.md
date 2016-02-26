@@ -115,7 +115,6 @@ The architecture of this software is presented in the figure below:
 ### Set Up
 
 #### Install
-* Well, there is nothing to install!
 * You will download a **.zip** from the [download area](#download)
 * Extract the **.zip** file to your chosen location, a new folder titled **TPT Automated Trader** will be created. For example, I have extracted the **.zip** to **D:\** drive
 
