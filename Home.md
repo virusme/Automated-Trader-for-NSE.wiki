@@ -12,7 +12,7 @@ Automated Trader for NSE
 
 **Requirements**:
 
-* Windows operating systems ( XP or higher)
+* Windows operating systems ( XP or higher), Linux and MacOS via [Mono](http://www.mono-project.com/)
 * .NET Environment (usually Win7 onwards the operating systems comes pre-loaded with .NET environment)
 * stable Internet connection (minimum speed 500kbps)
 * Account with [Interactive Brokers](http://www.interactivebrokers.com) for trading
