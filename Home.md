@@ -27,6 +27,7 @@ Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/aut
 > * License key will be generated and emailed to your email address. You will have to input this license key when prompted during the first run.
 > * The software is made available with single-computer license i.e. locked to one computer.
 > * In case you want to run this software on multiple computers increase the number of license's required during the registration process or contact info@theportfoliotrader.com for assistance.
+> * _This application should run fine on LINUX or MacOS via [Mono](http://www.mono-project.com/). However, I have not tested this thoroughly. Contact info@theportfoliotrader.com if you want me to perform a thorough testing on LINUX or MacOS_
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
