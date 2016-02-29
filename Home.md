@@ -79,7 +79,7 @@ Table of Contents
 The architecture of this software is presented in the figure below:
 ![Automated Trader for NSE](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/AutomatedTrader_Diagram.png)
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -139,7 +139,8 @@ The architecture of this software is presented in the figure below:
    *  Always in-sync with IB Gateway i.e. whenever IB Gateway delivers data, all logs, account summary, portfolio changes, order status changes are updated
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
+
 
 <br>
 <br>
@@ -175,7 +176,7 @@ The architecture of this software is presented in the figure below:
   ![Auto Trader](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_autotrade.png)
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -202,7 +203,7 @@ The architecture of this software is presented in the figure below:
 > * License keys are emailed to your email address when you downloaded the software.
 > * It is not mandatory to input the license key. However, **Auto Trade** facility will be only be activated for valid licenses. In case of invalid license key, you will have access to all other facility i.e. Interactive Brokers Gateway interface, but not **Auto Trade**. You will have the option of activating **Auto Trade** using **Activate Auto Trade** button on the **Connection** tab.
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 
 <br>
@@ -223,7 +224,7 @@ The architecture of this software is presented in the figure below:
 > ![servererr](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_servererrlogs.png)
 
 
-[Back to Top](#table-of-contents) 
+:arrow_double_up: [Back to Top](#table-of-contents) 
 
 <br>
 <br>
@@ -235,7 +236,7 @@ The architecture of this software is presented in the figure below:
 ![account](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_acct_subscribe.png)
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -249,7 +250,7 @@ The architecture of this software is presented in the figure below:
 ![closepos](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_portfolio_closepos.png)
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -263,7 +264,7 @@ The architecture of this software is presented in the figure below:
 ![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders.png)
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -293,7 +294,7 @@ The architecture of this software is presented in the figure below:
 >* **GLOBAL CANCEL** cancels all open orders in one go.
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -306,7 +307,7 @@ The architecture of this software is presented in the figure below:
 ![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_placed_orders_cancel.png)
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -323,7 +324,7 @@ The architecture of this software is presented in the figure below:
 >* Interactive Brokers provide execution report for the day (24 hours) and the **Report** table is always in-sync with IB data. Therefore, in most cases you will rarely have to **Request Executions** as they are delivered to this software as and when IB reports it.
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -354,7 +355,7 @@ The data provided in this setting will be used by auto-trade for determining you
 >* Every time **Apply** is clicked, the settings are saved for future use
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -371,7 +372,7 @@ The login and password provided here will be used to login to **The Portfolio Tr
 ![tpt_web](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_tptset.png)
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -401,7 +402,7 @@ The data provided here will be used for generating and saving reports, as well a
 >* **From-Email** and **To-Email** could be the same email address
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 
 <br>
@@ -421,7 +422,7 @@ This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-tradin
 >* The figure above shows the detailed process log
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -441,7 +442,7 @@ To View details of daily logs:
 ![tpt_logdiary](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_logdiary.png)
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -466,7 +467,7 @@ The report that will generated and emailed would consist of:
 >* Reports are organised in **MMYYYY** folder with **ddMMYYY.xlsx** format, for example report for **19th February 2016** will be under **reports/022016/** and the file name would be **19022016.xlsx**
 
 
-[Back to Top](#table-of-contents)
+:arrow_double_up: [Back to Top](#table-of-contents)
 
 <br>
 <br>
@@ -518,4 +519,7 @@ HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE 
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
 </p>
-[Back to Top](#table-of-contents)
+<br>
+:arrow_double_up: [Back to Top](#table-of-contents)
+
+[scroll-to-top]:https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/scroll-top-icon-25.png
