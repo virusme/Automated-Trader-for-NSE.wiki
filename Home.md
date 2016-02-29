@@ -29,6 +29,10 @@ Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/aut
 > * In case you want to run this software on multiple computers increase the number of license's required during the registration process or contact info@theportfoliotrader.com for assistance.
 > * _This application should run fine on LINUX and OS X/Mac OS via [Mono](http://www.mono-project.com/). However, I have not tested this thoroughly. Contact info@theportfoliotrader.com if you want me to perform a thorough testing on LINUX or OS X/Mac OS_
 
+<br>
+<br>
+
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
@@ -66,6 +70,8 @@ Table of Contents
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
+<br>
+<br>
 
 
 ##Architecture
@@ -73,8 +79,10 @@ Table of Contents
 The architecture of this software is presented in the figure below:
 ![Automated Trader for NSE](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/AutomatedTrader_Diagram.png)
 
-
 [Back to Top](#table-of-contents)
+
+<br>
+<br>
 
 ##Features
 ----------
@@ -88,6 +96,7 @@ The architecture of this software is presented in the figure below:
 
  ![Connection](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_connection.png)
 
+<br>
     
 * **Account** 
     * Account number indicator
@@ -98,6 +107,8 @@ The architecture of this software is presented in the figure below:
 
     ![Account](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_account.png)
 
+<br>
+
 * **Order**
     * Ticker description and Order description (including extra Ticker attributes and Order attributes)
     * What-If, Place Orders, GLOBAL CANCEL, Clear Orders buttons
@@ -106,6 +117,7 @@ The architecture of this software is presented in the figure below:
     * Cancel Order by right-click on Open Orders
 
     ![Orders](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_orders.png)
+<br>
 
 * **Executions**
     * Executions request settings
@@ -113,10 +125,14 @@ The architecture of this software is presented in the figure below:
     * Reports tab
 
     ![Executions](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_executions.png)
+
+<br>
     
 * **Settings**
    * All settings i.e. connection, ticker and order settings saved in an XML file (ibSet.xml)
    * Every time the application loads, it will retrieve settings from the settings XML file
+
+<br>
 
 * **In-Sync**
    *  Always in-sync with IB Gateway i.e. whenever IB Gateway delivers data, all logs, account summary, portfolio changes, order status changes are updated
@@ -124,21 +140,32 @@ The architecture of this software is presented in the figure below:
 
 [Back to Top](#table-of-contents)
 
+<br>
+<br>
+
 ###Auto Trade
 * **Trade Settings**
    * Set paths for downloaded files
    * Manage your trade details such as exchange, position size, margin, etc.
+
+<br>
    
 * **The Portfolio Trader Login**
     * Your login details for **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading/)
     * Stored locally, in your computer, using strong encryption
-    
+
+<br>
+
 * **Report Settings**
     * Set your to and from email and its mail settings for report delivery
     * Stored locally, in your computer, using strong encryption
+
+<br>
     
 * **Process**
     * One-Click processing for downloading, order management, placing orders and report generation
+
+<br>
 
 * **Orders, Log Diary and Log**
 	* List of day's orders and log diary of orders
@@ -149,6 +176,8 @@ The architecture of this software is presented in the figure below:
 
 [Back to Top](#table-of-contents)
 
+<br>
+<br>
 
 ## How To
 
@@ -160,6 +189,7 @@ The architecture of this software is presented in the figure below:
 
 ![first_open](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/firstrun_open.png)
 
+<br>
 
 #### First Run
 * Double click on **TradingAutomation.exe**
@@ -173,6 +203,9 @@ The architecture of this software is presented in the figure below:
 
 [Back to Top](#table-of-contents)
 
+
+<br>
+<br>
 
 ### Connect to IB gateway
 * Log in to your IB account via IB Gateway or Trader Workstation
@@ -191,6 +224,9 @@ The architecture of this software is presented in the figure below:
 
 [Back to Top](#table-of-contents) 
 
+<br>
+<br>
+
 ### Subscribe to account information
 * Go to **Account** tab
 * Click **Subscribe**
@@ -199,6 +235,10 @@ The architecture of this software is presented in the figure below:
 
 
 [Back to Top](#table-of-contents)
+
+<br>
+<br>
+
 
 ### Close open positions
 * Go to **Account** --> **Portfolio** tab
@@ -210,6 +250,10 @@ The architecture of this software is presented in the figure below:
 
 [Back to Top](#table-of-contents)
 
+<br>
+<br>
+
+
 ### Place or modify orders
 * Go to **Orders** tab
 * Click **Place/Modify Order**
@@ -220,6 +264,10 @@ The architecture of this software is presented in the figure below:
 
 [Back to Top](#table-of-contents)
 
+<br>
+<br>
+
+
 #### Changing extended ticker attributes
 * Go to **Orders** --> **Place/Modify Order**
 * Click **Ext. Ticker Attr.**
@@ -227,7 +275,7 @@ The architecture of this software is presented in the figure below:
 
 ![placeorder_extticker](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders_extticker.png)
 
-
+<br>
 
 #### Changing extended order attributes
 * Go to **Orders** --> **Place/Modify Order**
@@ -246,6 +294,10 @@ The architecture of this software is presented in the figure below:
 
 [Back to Top](#table-of-contents)
 
+<br>
+<br>
+
+
 ### Cancel orders
 * Go to **Orders** --> **Open Orders** tab
 * Right click on the order that you wish to cancel and select **Cancel Order**
@@ -254,6 +306,10 @@ The architecture of this software is presented in the figure below:
 
 
 [Back to Top](#table-of-contents)
+
+<br>
+<br>
+
 
 ### Check executions
 * Go to **Executions** tab
@@ -267,6 +323,10 @@ The architecture of this software is presented in the figure below:
 
 
 [Back to Top](#table-of-contents)
+
+<br>
+<br>
+
 
 ### Auto Trade: Set Trade Settings
 The data provided in this setting will be used by auto-trade for determining your security type, exchange, position size, etc.
@@ -295,6 +355,10 @@ The data provided in this setting will be used by auto-trade for determining you
 
 [Back to Top](#table-of-contents)
 
+<br>
+<br>
+
+
 ### Auto Trade: Set TPT Web Settings
 The login and password provided here will be used to login to **The Portfolio Trader**'s website.
 
@@ -307,6 +371,10 @@ The login and password provided here will be used to login to **The Portfolio Tr
 
 
 [Back to Top](#table-of-contents)
+
+<br>
+<br>
+
 
 ### Auto Trade: Set Report Settings
 The data provided here will be used for generating and saving reports, as well as emailing the report to your chosen email address
@@ -334,6 +402,11 @@ The data provided here will be used for generating and saving reports, as well a
 
 [Back to Top](#table-of-contents)
 
+
+<br>
+<br>
+
+
 ### Auto Trade:  One-Click Process
 This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-trading/nse-trading-trades/), check account information, process orders, manage orders, generate new orders to be placed, place orders to IB server, prepare a detailed report of this processing and email the report.
 
@@ -348,6 +421,10 @@ This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-tradin
 
 
 [Back to Top](#table-of-contents)
+
+<br>
+<br>
+
 
 ###Auto Trade: Orders & Log Diary
 Details of order management, daily orders and daily log (number of orders, file downloaded, etc.) will displayed here at the end of  [One-Click Process](#auto-trader-one-click-process)
@@ -364,6 +441,10 @@ To View details of daily logs:
 
 
 [Back to Top](#table-of-contents)
+
+<br>
+<br>
+
 
 ###Auto Trade: Report Format
 
@@ -386,9 +467,17 @@ The report that will generated and emailed would consist of:
 
 [Back to Top](#table-of-contents)
 
+<br>
+<br>
+
+
 Support
 ---------
 Contact info@theportfoliotrader.com for assistance or if you have any queries
+
+
+<br>
+<br>
 
 
 License
@@ -401,14 +490,19 @@ DISCLAIMER OF WARRANTY
 
 ALL THE COMPUTER PROGRAMS AND SOFTWARE ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. WE MAKE NO WARRANTIES, EXPRESS OR IMPLIED, THAT THEY ARE FREE OF ERROR, OR ARE CONSISTENT WITH ANY PARTICULAR STANDARD OF MERCHANTABILITY, OR THAT THEY WILL MEET YOUR REQUIREMENTS FOR ANY PARTICULAR APPLICATION. THEY SHOULD NOT BE RELIED ON FOR SOLVING A PROBLEM WHOSE INCORRECT SOLUTION COULD RESULT IN INJURY TO A PERSON OR LOSS OF PROPERTY. IF YOU DO USE THEM IN SUCH A MANNER, IT IS AT YOUR OWN RISK. THE AUTHOR AND PUBLISHER DISCLAIM ALL LIABILITY FOR DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES RESULTING FROM YOUR USE OF THE PROGRAMS.
 
+<br>
+
 ###Interactive Brokers API
 C# API is provided by [Interactive Brokers](http://www.interactivebrokers.com). Please refer to [Interactive Brokers](http://www.interactivebrokers.com) for any licensing terms and conditions of their API.
 
 **DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http://www.interactivebrokers.com) or any of its affiliates. 
 
+<br>
+
 ###The Portfolio Trader
 Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading) is provided by [The Portfolio Trader](http://www.theportfoliotrader.com). Please refer to [The Portfolio Trader](http://www.theportfoliotrader.com) for terms and conditions.
 
+<br>
 
 RISK DISCLOSURE STATEMENT
 -------------------------------
