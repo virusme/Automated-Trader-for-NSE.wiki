@@ -147,8 +147,10 @@ The architecture of this software is presented in the figure below:
   ![Auto Trader](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_autotrade.png)
 
 
-## How To
+[Back to Top](#table-of-contents)
 
+
+## How To
 
 ### Set Up
 
@@ -169,6 +171,8 @@ The architecture of this software is presented in the figure below:
 > * License keys are emailed to your email address when you downloaded the software.
 > * It is not mandatory to input the license key. However, **Auto Trade** facility will be only be activated for valid licenses. In case of invalid license key, you will have access to all other facility i.e. Interactive Brokers Gateway interface, but not **Auto Trade**. You will have the option of activating **Auto Trade** using **Activate Auto Trade** button on the **Connection** tab.
 
+[Back to Top](#table-of-contents)
+
 
 ### Connect to IB gateway
 * Log in to your IB account via IB Gateway or Trader Workstation
@@ -184,7 +188,8 @@ The architecture of this software is presented in the figure below:
 >* Server and error logs provide a log of IB server requests and any error reports that IB Server reports or that arise due to connection with IB Server
 > ![servererr](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_servererrlogs.png)
 
- 
+
+[Back to Top](#table-of-contents) 
 
 ### Subscribe to account information
 * Go to **Account** tab
@@ -193,6 +198,7 @@ The architecture of this software is presented in the figure below:
 ![account](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_acct_subscribe.png)
 
 
+[Back to Top](#table-of-contents)
 
 ### Close open positions
 * Go to **Account** --> **Portfolio** tab
@@ -375,7 +381,6 @@ Support
 Contact info@theportfoliotrader.com for assistance or if you have any queries
 
 
-<p align="center">
 License
 ----------
 All the computer programs and software are supplied with the explicit understanding that they are to be used for personal purposes only. It is expressly prohibited to use the software by any organisation, firm, Limited Liability Company or Private Limited company.
@@ -395,12 +400,10 @@ C# API is provided by [Interactive Brokers](http://www.interactivebrokers.com). 
 Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading) is provided by [The Portfolio Trader](http://www.theportfoliotrader.com). Please refer to [The Portfolio Trader](http://www.theportfoliotrader.com) for terms and conditions.
 
 
-Risk Disclosure Statement
+RISK DISCLOSURE STATEMENT
 -------------------------------
 THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANTIAL. YOU SHOULD THEREFORE CAREFULLY CONSIDER YOUR OBJECTIVES, FINANCIAL SITUATION, NEEDS AND ANY OTHER PERSONAL CIRCUMSTANCES TO DETERMINE WHETHER SUCH TRADING IS SUITABLE FOR YOU.
 
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
-
-</p>
