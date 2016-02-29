@@ -332,7 +332,7 @@ This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-tradin
 
 
 ###Auto Trade: Orders & Log Diary
-Details of order management, daily orders and daily log (number of orders, file downloaded, etc.) will displayed here at the end of  [**One-Click Process**](#auto-trader-one-click-process)
+Details of order management, daily orders and daily log (number of orders, file downloaded, etc.) will displayed here at the end of  [One-Click Process](#auto-trader-one-click-process)
 
 To View details of order management and daily orders:
 * Go to **Auto Trade** --> **Orders**
@@ -387,6 +387,8 @@ C# API is provided by [Interactive Brokers](http://www.interactivebrokers.com). 
 
 **DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http:www.interactivebrokers.com) or any of its affiliates. 
 
+###The Portfolio Trader
+Subscription to **The Portfolio Trader**'s [NSE Trades](#http://www.theportfoliotrader.com/nse-trading/) is governed by [**The Portfolio Trader**](#http://www.theportfoliotrader.com/)'s terms and conditions.
 
 
 Risk Disclosure Statement
