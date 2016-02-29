@@ -117,6 +117,7 @@ The architecture of this software is presented in the figure below:
     * Cancel Order by right-click on Open Orders
 
     ![Orders](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tab_orders.png)
+
 <br>
 
 * **Executions**
@@ -504,7 +505,7 @@ Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliot
 
 <br>
 
-RISK DISCLOSURE STATEMENT
+Risk Disclosure Statement
 -------------------------------
 THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANTIAL. YOU SHOULD THEREFORE CAREFULLY CONSIDER YOUR OBJECTIVES, FINANCIAL SITUATION, NEEDS AND ANY OTHER PERSONAL CIRCUMSTANCES TO DETERMINE WHETHER SUCH TRADING IS SUITABLE FOR YOU.
 
