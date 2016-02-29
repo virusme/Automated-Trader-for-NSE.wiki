@@ -385,10 +385,10 @@ ALL THE COMPUTER PROGRAMS AND SOFTWARE ARE PROVIDED "AS IS" WITHOUT WARRANTY OF 
 ###Interactive Brokers API
 C# API is provided by [Interactive Brokers](http://www.interactivebrokers.com). Please refer to [Interactive Brokers](http://www.interactivebrokers.com) for any licensing terms and conditions of their API.
 
-**DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http:www.interactivebrokers.com) or any of its affiliates. 
+**DISCLAIMER**: Automated Trader for NSE software is not approved by [Interactive Brokers](http://www.interactivebrokers.com) or any of its affiliates. 
 
 ###The Portfolio Trader
-Subscription to **The Portfolio Trader**'s [NSE Trades](#http://www.theportfoliotrader.com/nse-trading/) is governed by [**The Portfolio Trader**](#http://www.theportfoliotrader.com/)'s terms and conditions.
+Subscription to **The Portfolio Trader**'s [NSE Trades](http://www.theportfoliotrader.com/nse-trading) is provided by [The Portfolio Trader](http://www.theportfoliotrader.com). Please refer to [The Portfolio Trader](http://www.theportfoliotrader.com) for terms and conditions.
 
 
 Risk Disclosure Statement
