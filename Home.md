@@ -208,6 +208,7 @@ The architecture of this software is presented in the figure below:
 ![closepos](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_portfolio_closepos.png)
 
 
+[Back to Top](#table-of-contents)
 
 ### Place or modify orders
 * Go to **Orders** tab
@@ -217,6 +218,7 @@ The architecture of this software is presented in the figure below:
 ![placeorder](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_place_orders.png)
 
 
+[Back to Top](#table-of-contents)
 
 #### Changing extended ticker attributes
 * Go to **Orders** --> **Place/Modify Order**
@@ -242,6 +244,7 @@ The architecture of this software is presented in the figure below:
 >* **GLOBAL CANCEL** cancels all open orders in one go.
 
 
+[Back to Top](#table-of-contents)
 
 ### Cancel orders
 * Go to **Orders** --> **Open Orders** tab
@@ -250,6 +253,7 @@ The architecture of this software is presented in the figure below:
 ![placeorder_cancel](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_placed_orders_cancel.png)
 
 
+[Back to Top](#table-of-contents)
 
 ### Check executions
 * Go to **Executions** tab
@@ -262,6 +266,7 @@ The architecture of this software is presented in the figure below:
 >* Interactive Brokers provide execution report for the day (24 hours) and the **Report** table is always in-sync with IB data. Therefore, in most cases you will rarely have to **Request Executions** as they are delivered to this software as and when IB reports it.
 
 
+[Back to Top](#table-of-contents)
 
 ### Auto Trade: Set Trade Settings
 The data provided in this setting will be used by auto-trade for determining your security type, exchange, position size, etc.
@@ -288,7 +293,7 @@ The data provided in this setting will be used by auto-trade for determining you
 >* Every time **Apply** is clicked, the settings are saved for future use
 
 
-
+[Back to Top](#table-of-contents)
 
 ### Auto Trade: Set TPT Web Settings
 The login and password provided here will be used to login to **The Portfolio Trader**'s website.
@@ -301,6 +306,7 @@ The login and password provided here will be used to login to **The Portfolio Tr
 ![tpt_web](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_tptset.png)
 
 
+[Back to Top](#table-of-contents)
 
 ### Auto Trade: Set Report Settings
 The data provided here will be used for generating and saving reports, as well as emailing the report to your chosen email address
@@ -326,7 +332,7 @@ The data provided here will be used for generating and saving reports, as well a
 >* **From-Email** and **To-Email** could be the same email address
 
 
-
+[Back to Top](#table-of-contents)
 
 ### Auto Trade:  One-Click Process
 This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-trading/nse-trading-trades/), check account information, process orders, manage orders, generate new orders to be placed, place orders to IB server, prepare a detailed report of this processing and email the report.
@@ -340,6 +346,8 @@ This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-tradin
 >**Note**:
 >* The figure above shows the detailed process log
 
+
+[Back to Top](#table-of-contents)
 
 ###Auto Trade: Orders & Log Diary
 Details of order management, daily orders and daily log (number of orders, file downloaded, etc.) will displayed here at the end of  [One-Click Process](#auto-trader-one-click-process)
@@ -355,6 +363,7 @@ To View details of daily logs:
 ![tpt_logdiary](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_logdiary.png)
 
 
+[Back to Top](#table-of-contents)
 
 ###Auto Trade: Report Format
 
@@ -375,6 +384,7 @@ The report that will generated and emailed would consist of:
 >* Reports are organised in **MMYYYY** folder with **ddMMYYY.xlsx** format, for example report for **19th February 2016** will be under **reports/022016/** and the file name would be **19022016.xlsx**
 
 
+[Back to Top](#table-of-contents)
 
 Support
 ---------
@@ -407,3 +417,5 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
+
+[Back to Top](#table-of-contents)
