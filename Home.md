@@ -55,7 +55,7 @@ Table of Contents
     - [Auto Trade: Set TPT Web Settings](#auto-trade-set-tpt-web-settings)
     - [Auto Trade: Set Report Settings](#auto-trade-set-report-settings)
     - [Auto Trade:  One-Click Process](#auto-trade--one-click-process)
-    - [Auto Trade: Orders & Log Diary](#auto-trade-orders-&-log-diary)
+    - [Auto Trade: Orders & Log Diary](#auto-trade-orders--log-diary)
     - [Auto Trade: Report Format](#auto-trade-report-format)
   - [Support](#support)
   - [License](#license)
@@ -346,7 +346,7 @@ To View details of daily logs:
 
 
 
-###Auto Trader: Report Format
+###Auto Trade: Report Format
 
 ![tpt_report](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/2_report.png)
 
