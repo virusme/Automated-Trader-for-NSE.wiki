@@ -74,6 +74,8 @@ The architecture of this software is presented in the figure below:
 ![Automated Trader for NSE](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/AutomatedTrader_Diagram.png)
 
 
+[Back to Top](#table-of-contents)
+
 ##Features
 ----------
 
@@ -119,6 +121,8 @@ The architecture of this software is presented in the figure below:
 * **In-Sync**
    *  Always in-sync with IB Gateway i.e. whenever IB Gateway delivers data, all logs, account summary, portfolio changes, order status changes are updated
 
+
+[Back to Top](#table-of-contents)
 
 ###Auto Trade
 * **Trade Settings**
@@ -371,7 +375,7 @@ Support
 Contact info@theportfoliotrader.com for assistance or if you have any queries
 
 
-
+<p align="center">
 License
 ----------
 All the computer programs and software are supplied with the explicit understanding that they are to be used for personal purposes only. It is expressly prohibited to use the software by any organisation, firm, Limited Liability Company or Private Limited company.
@@ -398,3 +402,5 @@ THE RISK OF LOSS IN TRADING SECURITIES AND LEVERAGED INSTRUMENTS CAN BE SUBSTANT
 HIGH LEVERAGE OF LEVERAGE IS OFTEN OBTAINABLE. YOU SHOULD BE AWARE THAT THE USE OF LEVERAGE CAN LEAD TO LARGE LOSSES AS WELL AS GAINS.
 
 THIS BRIEF STATEMENT CANNOT DISCLOSE ALL OF THE RISKS AND OTHER SIGNIFICANT ASPECTS OF SECURITIES AND DERIVATIVES MARKETS. THEREFORE, YOU SHOULD CONSULT YOUR FINANCIAL ADVISOR OR ACCOUNTANT TO DETERMINE WHETHER TRADING IN SECURITES AND DERIVATIVES PRODUCTS IS APPROPRIATE FOR YOU IN LIGHT OF YOUR FINANCIAL CIRCUMSTANCES.
+
+</p?
