@@ -12,7 +12,7 @@ Automated Trader for NSE
 
 **Requirements**:
 
-* Windows operating systems ( XP or higher), Linux and MacOS via [Mono](http://www.mono-project.com/)
+* Windows operating systems ( XP or higher), LINUX and OS X/Mac OS via [Mono](http://www.mono-project.com/)
 * .NET Environment (usually Win7 onwards the operating systems comes pre-loaded with .NET environment, [Mono](http://www.mono-project.com/) on Linux and MacOS)
 * stable Internet connection (minimum speed 500kbps)
 * Account with [Interactive Brokers](http://www.interactivebrokers.com) for trading
@@ -27,7 +27,7 @@ Visit [Automated Trader for NSE](http://www.theportfoliotrader.com/downloads/aut
 > * License key will be generated and emailed to your email address. You will have to input this license key when prompted during the first run.
 > * The software is made available with single-computer license i.e. locked to one computer.
 > * In case you want to run this software on multiple computers increase the number of license's required during the registration process or contact info@theportfoliotrader.com for assistance.
-> * _This application should run fine on LINUX or MacOS via [Mono](http://www.mono-project.com/). However, I have not tested this thoroughly. Contact info@theportfoliotrader.com if you want me to perform a thorough testing on LINUX or MacOS_
+> * _This application should run fine on LINUX and OS X/Mac OS via [Mono](http://www.mono-project.com/). However, I have not tested this thoroughly. Contact info@theportfoliotrader.com if you want me to perform a thorough testing on LINUX or OS X/Mac OS_
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -55,6 +55,8 @@ Table of Contents
     - [Auto Trade: Set TPT Web Settings](#auto-trade-set-tpt-web-settings)
     - [Auto Trade: Set Report Settings](#auto-trade-set-report-settings)
     - [Auto Trade:  One-Click Process](#auto-trade--one-click-process)
+    - [Auto Trade: Orders & Log Diary](#auto-trade-orders-&-log-diary)
+    - [Auto Trade: Report Format](#auto-trade-report-format)
   - [Support](#support)
   - [License](#license)
   - [Risk Disclosure Statement](#risk-disclosure-statement)
@@ -327,6 +329,20 @@ This will download the [NSE Trades](http://www.theportfoliotrader.com/nse-tradin
 
 >**Note**:
 >* The figure above shows the detailed process log
+
+
+###Auto Trade: Orders & Log Diary
+Details of order management, daily orders and daily log (number of orders, file downloaded, etc.) will displayed here at the end of  [**One-Click Process**](#auto-trader-one-click-process)
+
+To View details of order management and daily orders:
+* Go to **Auto Trade** --> **Orders**
+
+![tpt_orders](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_orders.png)
+
+To View details of daily logs:
+* Go to **Auto Trade** --> **Log Diary**
+
+![tpt_logdiary](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/_at_logdiary.png)
 
 
 
